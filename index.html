@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Girlfriend's Day Gracey!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #000000;
+            overflow: hidden;
+            font-family: 'Roboto', sans-serif;
+            height: 100vh;
+        }
+
+        #starfield {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+        }
+
+        #content {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 0 20px;
+            transform: perspective(500px) rotateX(45deg);
+            transform-origin: bottom center;
+            animation: crawl 120s linear infinite;
+        }
+
+        @keyframes crawl {
+            0% {
+                transform: perspective(500px) rotateX(45deg) translateY(100vh);
+            }
+            100% {
+                transform: perspective(500px) rotateX(45deg) translateY(-200vh);
+            }
+        }
+
+        .paused {
+            animation-play-state: paused !important;
+        }
+
+        h1 {
+            text-align: center;
+            color: #00B7EB;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 900;
+            font-size: clamp(2rem, 8vw, 4rem);
+            margin-bottom: 3rem;
+            text-shadow: 0 0 20px #00B7EB;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #00B7EB;
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+            font-size: clamp(1.5rem, 6vw, 3rem);
+            margin: 4rem 0;
+            text-shadow: 0 0 20px #00B7EB;
+            letter-spacing: 3px;
+        }
+
+        p {
+            color: #FFFFFF;
+            font-family: 'Roboto', sans-serif;
+            font-size: clamp(1rem, 3vw, 1.5rem);
+            line-height: 1.8;
+            margin-bottom: 3rem;
+            text-align: left;
+            font-weight: 300;
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+
+        .image-container {
+            display: flex;
+            justify-content: center;
+            margin: 4rem 0;
+        }
+
+        .content-image {
+            max-width: 100%;
+            width: 600px;
+            height: 400px;
+            object-fit: cover;
+            border: 2px solid #FFFFFF;
+            border-radius: 10px;
+            opacity: 0.9;
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .content-image:hover {
+            opacity: 1;
+            box-shadow: 0 0 50px rgba(0, 183, 235, 0.5);
+        }
+
+        #controls {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: flex;
+            gap: 10px;
+            z-index: 1000;
+        }
+
+        .control-btn {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.9);
+            color: #000000;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .control-btn:hover {
+            background: rgba(0, 183, 235, 0.9);
+            color: white;
+            transform: scale(1.1);
+        }
+
+        .control-btn:active {
+            transform: scale(0.95);
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        @media (max-width: 768px) {
+            #content {
+                padding: 0 15px;
+            }
+            
+            .content-image {
+                width: 100%;
+                height: 250px;
+            }
+            
+            #controls {
+                bottom: 15px;
+                right: 15px;
+            }
+            
+            .control-btn {
+                width: 45px;
+                height: 45px;
+                font-size: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <canvas id="starfield"></canvas>
+    
+    <div id="content">
+        <h1>Happy Girlfriend's Day Gracey!</h1>
+        
+        <p>In a universe full of stars, planets, galaxies and so many more things. You shine brighter than all of them combined. And much more special than any individual one (not in a slow sense). What I want to say is that you mean the universe to me, and if there is something bigger than the universe itself then that's who you are. You're so much more than just a person, you're everything.</p>
+        
+        <div class="image-container">
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Snapchat-209721300.jpg-nPQxl9B1RdDUnI7AKnA7ve79POlBP2.jpeg" alt="Beautiful moment with Gracey" class="content-image">
+        </div>
+        
+        <p>I'm seriously no good with words, so sorry if i butcher this whole thing but, Happy Girlfriends Day Sweety. I wish I was with you to tell you these things myself, and show you how much I love you. Although I know that technically we aren't OFFICIALLY dating. You're so much more than just my girlfriend to me, you're the rest of my life and the only future that I want.</p>
+        
+        <div class="image-container">
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Snapchat-2039941288.jpg-0u02K8nezGPY7gmjFVaqofrJ8k7n6c.jpeg" alt="Sweet memories together" class="content-image">
+        </div>
+        
+        <p>Although I know that you struggle to see sometimes what I see in you. One day you'll understand and you'll see it yourself because I'll show you bit by bit just how amazing you are. I know that this wont change it but if it's worth anything. If the Lord allows it one day you'll be HOME for more than just me.</p>
+        
+        <div class="image-container">
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Snapchat-1899506121.jpg-jS73qOp12HO2RwDpYsv1NEGmDSxEc5.jpeg" alt="Gracey's beautiful smile" class="content-image">
+        </div>
+        
+        <p>You're the best partner I could have ever gotten in life. And far more than I ever asked for. Though today is Girlfriend's Day I will make sure that it's not the only day you feel appreciated and loved for being who you are. You're the best today, tomorrow, the day after that and every other day after that even if days, weeks, months and years seas to exist.</p>
+        
+        <div class="image-container">
+            <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Snapchat-574244443.jpg-SyD4VawKPprTROVt4uwZUp8ztitUaf.jpeg" alt="Close and precious moment" class="content-image">
+        </div>
+        
+        <h2>I LOVE YOU</h2>
+    </div>
+    
+    <div id="controls">
+        <button id="pauseBtn" class="control-btn" aria-label="Pause scrolling">⏸️</button>
+        <button id="playBtn" class="control-btn hidden" aria-label="Resume scrolling">▶️</button>
+    </div>
+
+    <script>
+        // Starfield Animation
+        const canvas = document.getElementById('starfield');
+        const ctx = canvas.getContext('2d');
+        
+        let stars = [];
+        let shootingStars = [];
+        let animationId;
+        
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        
+        function createStars() {
+            stars = [];
+            const numStars = Math.min(500, Math.floor((canvas.width * canvas.height) / 2000));
+            
+            for (let i = 0; i < numStars; i++) {
+                stars.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    size: Math.random() * 2 + 0.5,
+                    speedX: (Math.random() - 0.5) * 0.2,
+                    speedY: (Math.random() - 0.5) * 0.2,
+                    opacity: Math.random() * 0.8 + 0.2
+                });
+            }
+        }
+        
+        function createShootingStar() {
+            if (shootingStars.length >= 3) return;
+            
+            const side = Math.random() < 0.5 ? 'left' : 'right';
+            const startX = side === 'left' ? -10 : canvas.width + 10;
+            const startY = Math.random() * canvas.height * 0.7;
+            const endX = side === 'left' ? canvas.width + 10 : -10;
+            const endY = startY + (Math.random() - 0.5) * canvas.height * 0.3;
+            
+            shootingStars.push({
+                x: startX,
+                y: startY,
+                endX: endX,
+                endY: endY,
+                size: Math.random() * 2 + 3,
+                speed: Math.random() * 3 + 2,
+                life: 1,
+                trail: []
+            });
+        }
+        
+        function updateStars() {
+            stars.forEach(star => {
+                star.x += star.speedX;
+                star.y += star.speedY;
+                
+                if (star.x < 0) star.x = canvas.width;
+                if (star.x > canvas.width) star.x = 0;
+                if (star.y < 0) star.y = canvas.height;
+                if (star.y > canvas.height) star.y = 0;
+            });
+        }
+        
+        function updateShootingStars() {
+            shootingStars.forEach((star, index) => {
+                const dx = star.endX - star.x;
+                const dy = star.endY - star.y;
+                const distance = Math.sqrt(dx * dx + dy * dy);
+                
+                if (distance > star.speed) {
+                    star.trail.push({ x: star.x, y: star.y, life: 1 });
+                    star.x += (dx / distance) * star.speed;
+                    star.y += (dy / distance) * star.speed;
+                } else {
+                    star.life -= 0.02;
+                }
+                
+                // Update trail
+                star.trail.forEach((point, i) => {
+                    point.life -= 0.05;
+                    if (point.life <= 0) {
+                        star.trail.splice(i, 1);
+                    }
+                });
+                
+                if (star.life <= 0 && star.trail.length === 0) {
+                    shootingStars.splice(index, 1);
+                }
+            });
+        }
+        
+        function drawStars() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            // Draw regular stars
+            stars.forEach(star => {
+                ctx.beginPath();
+                ctx.arc(star.x, star.y, star.size, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 255, 255, ${star.opacity})`;
+                ctx.fill();
+            });
+            
+            // Draw shooting stars
+            shootingStars.forEach(star => {
+                // Draw trail
+                star.trail.forEach((point, index) => {
+                    const alpha = point.life * (index / star.trail.length);
+                    ctx.beginPath();
+                    ctx.arc(point.x, point.y, star.size * 0.5, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(255, 255, 255, ${alpha})`;
+                    ctx.fill();
+                });
+                
+                // Draw main star
+                ctx.beginPath();
+                ctx.arc(star.x, star.y, star.size, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 255, 255, ${star.life})`;
+                ctx.fill();
+            });
+        }
+        
+        function animate() {
+            updateStars();
+            updateShootingStars();
+            drawStars();
+            
+            // Randomly create shooting stars
+            if (Math.random() < 0.002) {
+                createShootingStar();
+            }
+            
+            animationId = requestAnimationFrame(animate);
+        }
+        
+        // Scroll Controls
+        const content = document.getElementById('content');
+        const pauseBtn = document.getElementById('pauseBtn');
+        const playBtn = document.getElementById('playBtn');
+        let isPaused = false;
+        
+        pauseBtn.addEventListener('click', () => {
+            isPaused = true;
+            content.classList.add('paused');
+            pauseBtn.classList.add('hidden');
+            playBtn.classList.remove('hidden');
+        });
+        
+        playBtn.addEventListener('click', () => {
+            isPaused = false;
+            content.classList.remove('paused');
+            playBtn.classList.add('hidden');
+            pauseBtn.classList.remove('hidden');
+        });
+        
+        // Manual scrolling when paused
+        let manualScrollY = 0;
+        
+        window.addEventListener('wheel', (e) => {
+            if (isPaused) {
+                e.preventDefault();
+                manualScrollY += e.deltaY * 0.5;
+                content.style.transform = `perspective(500px) rotateX(45deg) translateY(${manualScrollY}px)`;
+            }
+        });
+        
+        // Touch scrolling for mobile
+        let touchStartY = 0;
+        let touchCurrentY = 0;
+        
+        window.addEventListener('touchstart', (e) => {
+            if (isPaused) {
+                touchStartY = e.touches[0].clientY;
+            }
+        });
+        
+        window.addEventListener('touchmove', (e) => {
+            if (isPaused) {
+                e.preventDefault();
+                touchCurrentY = e.touches[0].clientY;
+                const deltaY = touchStartY - touchCurrentY;
+                manualScrollY += deltaY * 2;
+                content.style.transform = `perspective(500px) rotateX(45deg) translateY(${manualScrollY}px)`;
+                touchStartY = touchCurrentY;
+            }
+        });
+        
+        // Reset animation when it completes
+        content.addEventListener('animationiteration', () => {
+            if (!isPaused) {
+                manualScrollY = 0;
+            }
+        });
+        
+        // Initialize
+        window.addEventListener('resize', () => {
+            resizeCanvas();
+            createStars();
+        });
+        
+        // Start everything
+        resizeCanvas();
+        createStars();
+        animate();
+        
+        // Prevent default scrolling
+        window.addEventListener('wheel', (e) => {
+            if (!isPaused) {
+                e.preventDefault();
+            }
+        }, { passive: false });
+        
+        window.addEventListener('touchmove', (e) => {
+            if (!isPaused) {
+                e.preventDefault();
+            }
+        }, { passive: false });
+    </script>
+</body>
+</html>
